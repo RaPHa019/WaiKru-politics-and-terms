@@ -374,10 +374,11 @@
   <p><strong>O que é enviado ao provedor de IA</strong>, a cada uso:</p>
   <ul>
     <li>o texto que o professor escreveu ou ditou, que pode citar alunos pelo nome e trazer o que ele disser sobre a aula;</li>
-    <li>a lista dos alunos daquele professor, com nome e o identificador interno de cada um, para a IA escolher entre alunos que já existem em vez de inventar nomes;</li>
-    <li>os rótulos de aula que o professor já usa (por exemplo, "Iniciantes" ou "Particular").</li>
+    <li>a lista de <strong>todos</strong> os alunos com vínculo ativo com aquele professor (não só os que vieram à aula), com o nome de cada um, um código temporário (a1, a2…) no lugar do identificador interno e a indicação de quem costuma vir naquele dia e horário, calculada pelas presenças das últimas 8 semanas. Serve para a IA escolher entre alunos que já existem em vez de inventar nomes e para entender "todo mundo";</li>
+    <li>os rótulos de aula que o professor já usa (por exemplo, "Iniciantes" ou "Particular");</li>
+    <li>o catálogo de conteúdos de treino do app (por exemplo, "Clinch" ou "Teep").</li>
   </ul>
-  <p>Não vão e-mail, telefone, peso, altura, pagamentos, anotações, treinos declarados nem avaliações. O provedor recebe esses dados só para montar o rascunho daquele pedido (seção 4).</p>
+  <p>O WaiKru não tira dos cadastros e-mail, telefone, peso, altura, pagamentos, anotações, treinos declarados nem avaliações para mandar ao provedor. Mas o texto vai como foi escrito ou ditado: se o professor citar um desses dados, ele vai junto. O provedor recebe esses dados só para montar o rascunho daquele pedido (seção 4).</p>
   <p><strong>Cuidado com o que você escreve.</strong> O texto vai ao provedor como foi escrito. Escreva só o que serve para registrar a aula e evite informações de saúde, lesões ou outros dados sensíveis dos alunos.</p>
 
   <p><strong>Não coletamos</strong>: dados de localização em tempo real, contatos do dispositivo, câmera (exceto leitura de QR Code para check-in) ou áudio. O app não usa o microfone: no "Conte a aula", o ditado é feito pelo teclado do aparelho (seção 2.3).</p>
@@ -439,7 +440,7 @@
         <td>Claude (API)</td>
         <td>Anthropic, PBC (EUA)</td>
         <td>Montar o rascunho da aula no "Conte a aula" (seção 2.3), só quando o professor usa o recurso</td>
-        <td>O texto da aula, nome e identificador dos alunos daquele professor e os rótulos de aula</td>
+        <td>O texto da aula; nome, código temporário e frequência habitual de todos os alunos com vínculo ativo com o professor; os rótulos de aula e o catálogo de conteúdos</td>
       </tr>
     </tbody>
   </table>
@@ -520,7 +521,7 @@
   <!-- 10 -->
   <h2>10. Transferência Internacional de Dados</h2>
   <p>Os serviços do Google (Firebase) e do RevenueCat podem processar dados em servidores fora do Brasil. Ambas as empresas adotam mecanismos de proteção adequados à LGPD (cláusulas contratuais padrão e certificações de privacidade). Nossa API e banco de dados principal estão hospedados em servidores no Brasil.</p>
-  <p>No "Conte a aula" (seção 2.3), o texto da aula, os nomes e identificadores dos alunos do professor e os rótulos de aula são enviados à Anthropic, nos <strong>Estados Unidos</strong>, para gerar o rascunho. Essa transferência segue os termos comerciais da Anthropic, que incluem o adendo de tratamento de dados dela e proíbem usar esses dados para treinar modelos. Se você é aluno e não quer que seus dados passem por essa transferência, peça ao seu professor para registrar suas aulas sem usar o recurso.</p>
+  <p>No "Conte a aula" (seção 2.3), o texto da aula, o nome, o código temporário e a frequência habitual de todos os alunos com vínculo ativo com o professor, os rótulos de aula e o catálogo de conteúdos são enviados à Anthropic, nos <strong>Estados Unidos</strong>, para gerar o rascunho. Essa transferência segue os termos comerciais da Anthropic, que incluem o adendo de tratamento de dados dela e proíbem usar esses dados para treinar modelos. Como cada uso envia a lista de todos os alunos com vínculo ativo, e não só os da aula, registrar à mão só as suas aulas não basta. Se você é aluno e não quer que seus dados passem por essa transferência, peça ao seu professor para não usar o recurso enquanto você estiver vinculado a ele.</p>
 
   <!-- 11 -->
   <h2>11. Alterações nesta Política</h2>
