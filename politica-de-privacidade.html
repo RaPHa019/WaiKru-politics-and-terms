@@ -236,7 +236,7 @@
 
 <div class="container">
   <h1>Política de Privacidade</h1>
-  <p class="updated">Última atualização: novembro de 2026</p>
+  <p class="updated">Última atualização: 29 de novembro de 2026</p>
 
   <div class="intro">
     Esta Política de Privacidade descreve como o WaiKru coleta, usa, armazena e protege as informações de seus usuários, em conformidade com a <strong>Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)</strong>. Ao usar o aplicativo, você concorda com as práticas descritas aqui.
@@ -292,6 +292,11 @@
         <td>Assinatura</td>
         <td>Status da assinatura (Free/Pro), data de renovação</td>
         <td>Controle de entitlements</td>
+      </tr>
+      <tr>
+        <td>Conte a aula (opcional)</td>
+        <td>O texto que o professor escreve ou dita sobre a aula, e o rascunho que a IA monta a partir dele</td>
+        <td>Preencher a tela de Registrar aula para o professor conferir (seção 2.3)</td>
       </tr>
     </tbody>
   </table>
@@ -362,7 +367,21 @@
   <p>Se você tem vínculo ativo com algum professor, o app pode perguntar, depois do seu segundo "Treinei", se você topa sparring (<em>Não curto · Leve · Mais pesado</em>). Se você topar, ele pergunta também qual equipamento você tem: luva, bucal e caneleira. A resposta é sobre o que você <strong>quer</strong>, nunca sobre o que você aguenta. Você pode responder "Agora não", e mudar ou tirar a resposta no Perfil quando quiser. Se você responder "Não curto" ou "Agora não", nenhum equipamento é guardado.</p>
   <p>Para quê: o professor monta as duplas e decide em que aula dar sparring sem depender da memória. Quem vê: você, e <strong>todos os professores com vínculo ativo veem a mesma resposta, com a data em que você respondeu</strong>. Para o professor, "Agora não" aparece como "sem resposta". Se um vínculo for desativado, aquele professor deixa de ver. Guardamos o histórico das respostas para não perder a data, e tudo é apagado na exclusão da conta.</p>
 
-  <p><strong>Não coletamos</strong>: dados de localização em tempo real, contatos do dispositivo, câmera (exceto leitura de QR Code para check-in) ou microfone.</p>
+  <h3>2.3 Conte a aula: rascunho da aula com IA</h3>
+  <p>Na tela de Registrar aula, o professor pode contar como foi a aula num campo de texto, por exemplo: <em>"Hoje vieram o João e a Maria Clara, treinamos clinch e chute baixo, foi uma aula 4"</em>. O WaiKru usa um provedor de inteligência artificial para transformar esse texto num <strong>rascunho</strong> da aula: quem veio, o que foi treinado, a nota e as observações. O rascunho aparece na tela de Registrar aula e <strong>só vira aula quando o professor confere e salva</strong>. A IA nunca salva nada sozinha e nunca cria um aluno.</p>
+  <p><strong>É opcional.</strong> O professor pode registrar a aula do jeito de sempre, sem usar o recurso, e nada muda no resto do app.</p>
+  <p><strong>Voz.</strong> O professor pode ditar o texto pelo microfone do teclado do próprio celular. O WaiKru não grava áudio e não recebe áudio: o reconhecimento de voz é feito pelo teclado do aparelho, e segue a política de privacidade de quem faz o teclado (Google, Apple ou outro). O WaiKru recebe só o texto que aparece no campo.</p>
+  <p><strong>O que é enviado ao provedor de IA</strong>, a cada uso:</p>
+  <ul>
+    <li>o texto que o professor escreveu ou ditou, que pode citar alunos pelo nome e trazer o que ele disser sobre a aula;</li>
+    <li>a lista de <strong>todos</strong> os alunos com vínculo ativo com aquele professor (não só os que vieram à aula), com o nome de cada um, um código temporário (a1, a2…) no lugar do identificador interno e a indicação de quem costuma vir naquele dia e horário, calculada pelas presenças das últimas 8 semanas. Serve para a IA escolher entre alunos que já existem em vez de inventar nomes e para entender "todo mundo";</li>
+    <li>os rótulos de aula que o professor já usa (por exemplo, "Iniciantes" ou "Particular");</li>
+    <li>o catálogo de conteúdos de treino do app (por exemplo, "Clinch" ou "Teep").</li>
+  </ul>
+  <p>O WaiKru não tira dos cadastros e-mail, telefone, peso, altura, pagamentos, anotações, treinos declarados nem avaliações para mandar ao provedor. Mas o texto vai como foi escrito ou ditado: se o professor citar um desses dados, ele vai junto. O provedor recebe esses dados só para montar o rascunho daquele pedido (seção 4).</p>
+  <p><strong>Cuidado com o que você escreve.</strong> O texto vai ao provedor como foi escrito. Escreva só o que serve para registrar a aula e evite informações de saúde, lesões ou outros dados sensíveis dos alunos.</p>
+
+  <p><strong>Não coletamos</strong>: dados de localização em tempo real, contatos do dispositivo, câmera (exceto leitura de QR Code para check-in) ou áudio. O app não usa o microfone: no "Conte a aula", o ditado é feito pelo teclado do aparelho (seção 2.3).</p>
 
   <!-- 3 -->
   <h2>3. Base Legal para o Tratamento (LGPD)</h2>
@@ -371,6 +390,7 @@
     <li><strong>Legítimo interesse</strong> (art. 7º, IX): dados de uso anônimos para melhorias do produto, e o e-mail original de uma conta excluída, guardado só para impedir um segundo período de teste gratuito (seção 7)</li>
     <li><strong>Consentimento</strong> (art. 7º, I): quando solicitamos permissões específicas do dispositivo</li>
   </ul>
+  <p><strong>Conte a aula</strong> (seção 2.3): o texto que o professor envia faz parte do serviço que ele contratou e só é tratado quando ele escolhe usar o recurso. Os dados dos alunos que vão junto seguem a seção 5: quem os registra é o professor, e o WaiKru e o provedor de IA tratam esses dados em nome dele.</p>
   <p><strong>Para o aluno que usa o app</strong>:</p>
   <ul>
     <li><strong>Execução de contrato</strong> (art. 7º, V): conta, vínculos e pedidos de vínculo, treinos declarados, meta semanal, o identificador de notificação e o fuso. Sem eles o app não funciona</li>
@@ -416,8 +436,16 @@
         <td>Gestão de assinaturas (In-App Purchase)</td>
         <td>ID de usuário anônimo, status de assinatura</td>
       </tr>
+      <tr>
+        <td>Claude (API)</td>
+        <td>Anthropic, PBC (EUA)</td>
+        <td>Montar o rascunho da aula no "Conte a aula" (seção 2.3), só quando o professor usa o recurso</td>
+        <td>O texto da aula; nome, código temporário e frequência habitual de todos os alunos com vínculo ativo com o professor; os rótulos de aula e o catálogo de conteúdos</td>
+      </tr>
     </tbody>
   </table>
+
+  <p>A Anthropic atua como <strong>operadora</strong>: trata esses dados em nome do WaiKru, só para gerar o rascunho, e o WaiKru fala com ela pelo servidor (o app nunca se conecta direto a ela). Pela documentação oficial da Anthropic, os dados enviados pela API <strong>não são usados para treinar os modelos dela</strong> e são apagados dos sistemas dela <strong>em até 30 dias</strong>. A exceção é conteúdo sinalizado por violar a política de uso da Anthropic, que ela pode guardar por até 2 anos, ou quando a lei exigir. Fontes: <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" style="color: var(--accent-light);">retenção de dados</a>, <a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training" style="color: var(--accent-light);">uso para treinamento</a> e <a href="https://www.anthropic.com/legal/commercial-terms" style="color: var(--accent-light);">termos comerciais</a> da Anthropic.</p>
 
   <p><strong>Não vendemos, alugamos ou compartilhamos</strong> dados pessoais com anunciantes ou terceiros para fins de marketing.</p>
 
@@ -431,6 +459,7 @@
     <li>Solicitar a exclusão dos dados ao encerrar o relacionamento com o aluno</li>
   </ul>
   <p>Isso vale para os alunos que o professor cadastra pelo nome. Nesse caso o professor é o controlador e o WaiKru é o operador, que trata os dados em nome dele. Quando o aluno cria a própria conta, <strong>o WaiKru é o controlador</strong> do que o aluno informa nela (seção 2.1): o aluno vê, corrige e apaga esses dados pelo app, e o WaiKru os trata como descrito nesta política. Se o aluno cadastrado pelo nome criar conta depois, o professor pode juntar os dois registros; o app pergunta e nunca junta sozinho.</p>
+  <p>No "Conte a aula" (seção 2.3), o texto que o professor escreve sobre a aula e cita seus alunos é dele, como o resto do registro da aula. Para os alunos cadastrados pelo nome, vale o mesmo arranjo: o professor é o controlador, o WaiKru é o operador, e a Anthropic trata o texto em nome do WaiKru, como suboperadora. Cabe ao professor informar aos alunos que pode usar esse recurso e escrever só o necessário para registrar a aula.</p>
 
   <!-- 6 -->
   <h2>6. Armazenamento e Segurança</h2>
@@ -448,6 +477,7 @@
     <li><strong>Dados de conta</strong>: mantidos enquanto a conta estiver ativa</li>
     <li><strong>Dados de alunos e histórico</strong>: mantidos enquanto o professor mantiver a academia ativa</li>
     <li><strong>Logs de uso</strong>: anonimizados e retidos por até 12 meses</li>
+    <li><strong>Conte a aula</strong>: o WaiKru guarda o texto enviado e o rascunho gerado por <strong>até 90 dias</strong>, para medir e melhorar a qualidade do rascunho (por exemplo, comparar o rascunho com a aula que o professor salvou). Depois desse prazo, apaga ou anonimiza, tirando nomes e identificadores. A aula salva pelo professor segue a regra dos dados de alunos e histórico. O que a Anthropic guarda do lado dela está na seção 4</li>
     <li><strong>Após exclusão de conta</strong>: a exclusão é <strong>imediata</strong>. No mesmo momento, o nome vira "Conta excluída", o e-mail, a senha e os dados pessoais do perfil são apagados, a conta é desativada e todas as sessões abertas são encerradas. Guardamos à parte apenas o e-mail original, <strong>sem prazo</strong>, por legítimo interesse e só para que uma conta nova com o mesmo e-mail não ganhe outro período de teste gratuito</li>
     <li><strong>Exclusão da conta do aluno</strong>: ao excluir a conta pelo Perfil, o app apaga na hora seus treinos (com nota e avaliação), sua meta semanal, suas respostas de sparring, seu objetivo, bio, WhatsApp, fuso, aparelhos e pedidos de vínculo, desliga a foto da conta e desativa seus vínculos. O arquivo da foto continua no nosso servidor depois da exclusão: só a ligação dele com a conta é apagada. Ficam, presos a "Conta excluída" e sem seu nome, os fatos registrados pelos professores (presenças, prajieds e anotações) e as médias de avaliação já publicadas, que são agregadas</li>
   </ul>
@@ -491,6 +521,7 @@
   <!-- 10 -->
   <h2>10. Transferência Internacional de Dados</h2>
   <p>Os serviços do Google (Firebase) e do RevenueCat podem processar dados em servidores fora do Brasil. Ambas as empresas adotam mecanismos de proteção adequados à LGPD (cláusulas contratuais padrão e certificações de privacidade). Nossa API e banco de dados principal estão hospedados em servidores no Brasil.</p>
+  <p>No "Conte a aula" (seção 2.3), o texto da aula, o nome, o código temporário e a frequência habitual de todos os alunos com vínculo ativo com o professor, os rótulos de aula e o catálogo de conteúdos são enviados à Anthropic, nos <strong>Estados Unidos</strong>, para gerar o rascunho. Essa transferência segue os termos comerciais da Anthropic, que incluem o adendo de tratamento de dados dela e proíbem usar esses dados para treinar modelos. Como cada uso envia a lista de todos os alunos com vínculo ativo, e não só os da aula, registrar à mão só as suas aulas não basta. Se você é aluno e não quer que seus dados passem por essa transferência, peça ao seu professor para não usar o recurso enquanto você estiver vinculado a ele.</p>
 
   <!-- 11 -->
   <h2>11. Alterações nesta Política</h2>
